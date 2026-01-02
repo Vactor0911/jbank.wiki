@@ -27,4 +27,4 @@ curl -X GET https://jbank.vactor0911.dev/api/health
 | parameter | type | optional | description |
 | --------- | ------ | -------- | ----------- |
 | status | String | No | 서버 정상 작동 여부 |
-| message | String | No | 헬스체크 메시지 |
+| message | String | No | 응답 메시지 |
