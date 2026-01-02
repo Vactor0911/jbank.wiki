@@ -11,6 +11,6 @@
 <details>
   <summary> 기본</summary>
   <ul>
-    <li><a href="#">health</a></li>
+    <li><a href="https://github.com/Vactor0911/jbank/wiki/health">health</a></li>
   </ul>
 </details>
