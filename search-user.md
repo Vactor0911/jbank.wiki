@@ -51,7 +51,7 @@ curl -X GET https://{SERVER_URL}/api/user/76561198120839323 \
 ### Response Elements
 | parameter | type | optional | description |
 | --------- | ------ | -------- | ----------- |
-| success | String | No | 요청 성공 여부 |
+| success | Boolean | No | 요청 성공 여부 |
 | message | String | No | 요청 성공 메시지 |
 | data | Object | No | 응답 데이터 |
 | data.users | Array | No | 검색된 사용자 배열 |
@@ -80,5 +80,5 @@ curl -X GET https://{SERVER_URL}/api/user/76561198120839323 \
 ### Error Response Elements
 | parameter | type | optional | description |
 | --------- | ------ | -------- | ----------- |
-| success | String | No | 요청 성공 여부 |
+| success | Boolean | No | 요청 성공 여부 |
 | error | String | No | 에러 메시지 |
