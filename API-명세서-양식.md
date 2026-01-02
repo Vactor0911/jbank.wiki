@@ -34,11 +34,11 @@ curl -X POST https://{SERVER_URL}/api/test \
 ### Response Syntax
 ```json
 {
-  "key": "value",
+  "query": "hello world!",
 }
 ```
 
 ### Response Elements
 | parameter | domain | optional | description |
 | --------- | ------ | -------- | ----------- |
-| Value1 | String | No | Test Value |
+| query | String | No | 검색 결과 |
