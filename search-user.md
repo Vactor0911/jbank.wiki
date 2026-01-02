@@ -81,4 +81,4 @@ curl -X GET https://{SERVER_URL}/api/user/76561198120839323 \
 | parameter | type | optional | description |
 | --------- | ------ | -------- | ----------- |
 | success | Boolean | No | 요청 성공 여부 |
-| error | String | No | 에러 메시지 |
+| error | String | No | 오류 메시지 |
