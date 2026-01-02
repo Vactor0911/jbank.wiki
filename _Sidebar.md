@@ -18,6 +18,6 @@
 <details>
   <summary>사용자</summary>
   <ul>
-    <li><a href="https://github.com/Vactor0911/jbank/wiki/user-create">사용자 생성</a></li>
+    <li><a href="https://github.com/Vactor0911/jbank/wiki/create-user">사용자 생성</a></li>
   </ul>
 </details>
