@@ -31,6 +31,8 @@ curl -X POST https://{SERVER_URL}/api/user/ \
 <br />
 
 ## Response
+- `201 Created`
+
 ### Response Syntax
 ```json
 {
@@ -49,3 +51,24 @@ curl -X POST https://{SERVER_URL}/api/user/ \
 | message | String | No | 성공 응답 메시지 |
 | data | Object | No | 응답 데이터 |
 | data.userUuid | String | No | 생성된 사용자 uuid |
+
+<br />
+
+## Error Response
+- `400 Bad Request`
+- `401 Unauthorized`
+- `409 Conflict`
+
+### Error Response Syntax
+```json
+{
+    "success": false,
+    "error": "이미 존재하는 스팀 고유번호입니다."
+}
+```
+
+### Error Response Elements
+| parameter | type | optional | description |
+| --------- | ------ | -------- | ----------- |
+| success | Boolean | No | 응답 성공 여부 |
+| error | String | No | 오류 메시지 |
