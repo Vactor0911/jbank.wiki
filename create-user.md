@@ -12,7 +12,7 @@
 ## Request
 ### Request Syntax
 ```cmd
-curl -X POST https://{SERVER_URL}/api/user/ \
+curl -X POST https://jbank.vactor0911.dev/api/user/ \
   -H "x-api-key: {API_KEY}" \
   -d '{ \
       	"steamId": "76561198045021237", \
