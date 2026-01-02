@@ -9,14 +9,8 @@
 ## Request
 ### Request Syntax
 ```cmd
-curl -X GET https://{SERVER_URL}/api/health \
-  -H "apiKey: {API_KEY}"
+curl -X GET https://{SERVER_URL}/api/health
 ```
-
-### Request Header
-| parameter | type | optional | description |
-| --------- | ------ | -------- | ----------- |
-| apiKey | String | No | Jbank API 키 |
 
 <br />
 
