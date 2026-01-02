@@ -9,7 +9,7 @@
 ## Request
 ### Request Syntax
 ```cmd
-curl -X POST https://{SERVER_URL}/api/test \
+curl -X GET https://{SERVER_URL}/api/test \
   -H "apiKey: {API_KEY}"
 ```
 
