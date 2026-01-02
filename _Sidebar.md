@@ -6,7 +6,7 @@
 
 <hr />
 
-<h4>:page_facing_up: API 명세서</h4>
+<h3>:page_facing_up: API 명세서</h3>
 
 <details>
   <summary> 기본</summary>
