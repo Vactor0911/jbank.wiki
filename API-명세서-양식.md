@@ -18,12 +18,12 @@ curl -X POST https://{SERVER_URL}/api/test \
 ```
 
 ### Request Header
-| parameter | domain | optional | description |
+| parameter | type | optional | description |
 | --------- | ------ | -------- | ----------- |
 | Key | String | No | API 키 |
 
 ### Request Body
-| parameter | domain | optional | description |
+| parameter | type | optional | description |
 | --------- | ------ | -------- | ----------- |
 | title | String | No | 제목 |
 | content | String | No | 내용 |
@@ -39,6 +39,6 @@ curl -X POST https://{SERVER_URL}/api/test \
 ```
 
 ### Response Elements
-| parameter | domain | optional | description |
+| parameter | type | optional | description |
 | --------- | ------ | -------- | ----------- |
 | query | String | No | 검색 결과 |
