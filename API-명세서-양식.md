@@ -31,6 +31,8 @@ curl -X POST https://{SERVER_URL}/api/test \
 <br />
 
 ## Response
+- `200 OK`
+
 ### Response Syntax
 ```json
 {
@@ -42,3 +44,20 @@ curl -X POST https://{SERVER_URL}/api/test \
 | parameter | type | optional | description |
 | --------- | ------ | -------- | ----------- |
 | query | String | No | 검색 결과 |
+
+<br />
+
+## Error Response
+- `400 Bad Request`
+
+### Error Response Syntax
+```json
+{
+  "error": "hello world!",
+}
+```
+
+### Error Response Elements
+| parameter | type | optional | description |
+| --------- | ------ | -------- | ----------- |
+| error | String | No | 오류 메시지 |
