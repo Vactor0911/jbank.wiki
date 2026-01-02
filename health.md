@@ -10,7 +10,7 @@
 ### Request Syntax
 ```cmd
 curl -X POST https://{SERVER_URL}/api/test \
-  -H "apiKey: {API_KEY}" \
+  -H "apiKey: {API_KEY}"
 ```
 
 ### Request Header
