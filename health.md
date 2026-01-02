@@ -9,7 +9,7 @@
 ## Request
 ### Request Syntax
 ```cmd
-curl -X GET https://{SERVER_URL}/api/health
+curl -X GET https://jbank.vactor0911.dev/api/health
 ```
 
 <br />
