@@ -1,6 +1,6 @@
-- **Overview** : Test API document
+- **Overview** : Jbank 사용자 생성 (추후 로직 변경 예정)
 - **HTTP Method** : `POST`
-- **Endpoint** : `/api/test`
+- **Endpoint** : `/api/user/`
 
 ---
 
@@ -9,24 +9,24 @@
 ## Request
 ### Request Syntax
 ```cmd
-curl -X POST https://{SERVER_URL}/api/test \
-  -H "Key: {API_KEY}" \
+curl -X POST https://{SERVER_URL}/api/user/ \
+  -H "x-api-key: {API_KEY}" \
   -d '{ \
-      	"title": "제목", \
-        "content": "내용" \
+      	"steamId": "76561198045021237", \
+        "password": "1234" \
       }'
 ```
 
 ### Request Header
 | parameter | type | optional | description |
 | --------- | ------ | -------- | ----------- |
-| Key | String | No | API 키 |
+| x-api-key | String | No | Jbank API 키 |
 
 ### Request Body
 | parameter | type | optional | description |
 | --------- | ------ | -------- | ----------- |
-| title | String | No | 제목 |
-| content | String | No | 내용 |
+| steamId | String | No | 스팀 고유번호 (SteamID64) |
+| password | String | No | 숫자 4자리 계좌 비밀번호 |
 
 <br />
 
@@ -34,11 +34,18 @@ curl -X POST https://{SERVER_URL}/api/test \
 ### Response Syntax
 ```json
 {
-  "query": "hello world!",
+    "success": true,
+    "message": "사용자가 성공적으로 생성되었습니다.",
+    "data": {
+        "userUuid": "be850f22-2ccc-4055-b185-02a2c8a70a25"
+    }
 }
 ```
 
 ### Response Elements
 | parameter | type | optional | description |
 | --------- | ------ | -------- | ----------- |
-| query | String | No | 검색 결과 |
+| success | Boolean | No | 요청 성공 여부 |
+| message | String | No | 성공 응답 메시지 |
+| data | Object | No | 응답 데이터 |
+| data.userUuid | String | No | 생성된 사용자 uuid |
