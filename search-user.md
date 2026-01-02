@@ -9,7 +9,7 @@
 ## Request
 ### Request Syntax
 ```cmd
-curl -X GET https://{SERVER_URL}/api/user/76561198120839323 \
+curl -X GET https://jbank.vactor0911.dev/api/user/76561198120839323 \
   -H "x-api-key: {API_KEY}"
 ```
 
