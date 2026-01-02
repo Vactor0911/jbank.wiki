@@ -6,6 +6,20 @@
 
 <br />
 
+## Request
+### Request Syntax
+```cmd
+curl -X POST https://{SERVER_URL}/api/test \
+  -H "apiKey: {API_KEY}" \
+```
+
+### Request Header
+| parameter | type | optional | description |
+| --------- | ------ | -------- | ----------- |
+| apiKey | String | No | Jbank API 키 |
+
+<br />
+
 ## Response
 ### Response Syntax
 ```json
