@@ -45,13 +45,11 @@ curl -X POST https://jbank.vactor0911.dev/api/bank/v1/transaction/deposit \
                 "uuid": "bank-account-uuid",
                 "steamName": "Jbank 은행",
                 "accountNumber": "0000-0000",
-                "currentBalance": "99900000"
             },
             "receiver": {
                 "uuid": "user-account-uuid",
                 "steamName": "백터 (Vactor0911)",
                 "accountNumber": "1234-5678",
-                "currentBalance": "150000"
             },
             "currencyCode": "CRD",
             "amount": 100000
@@ -69,11 +67,9 @@ curl -X POST https://jbank.vactor0911.dev/api/bank/v1/transaction/deposit \
 | data.transaction.sender.uuid | String | No | 송금인 uuid |
 | data.transaction.sender.steamName | String | No | 송금인 Steam 닉네임 |
 | data.transaction.sender.accountNumber | String | No | 송금인 계좌 번호 |
-| data.transaction.sender.currentBalance | String | No | 송금인 계좌 잔액 |
 | data.transaction.receiver.uuid | String | No | 수취인 uuid |
 | data.transaction.receiver.steamName | String | No | 수취인 Steam 닉네임 |
 | data.transaction.receiver.accountNumber | String | No | 수취인 계좌 번호 |
-| data.transaction.receiver.currentBalance | String | No | 수취인 계좌 잔액 |
 | data.transaction.currencyCode | String | No | 거래 통화 코드 |
 | data.transaction.amount| String | No | 거래 금액 |
 
