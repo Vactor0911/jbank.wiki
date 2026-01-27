@@ -80,6 +80,7 @@ curl -X POST https://jbank.vactor0911.dev/api/bank/v1/transaction/deposit \
 - `401 Unauthorized`
 - `403 Forbidden`
 - `404 Not Found`
+- `422 Unprocessable Content`
 
 ### Error Response Syntax
 ```json
