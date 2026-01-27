@@ -26,7 +26,7 @@ curl -X POST https://jbank.vactor0911.dev/api/bank/v1/transaction/deposit \
 | parameter | type | optional | description |
 | --------- | ------ | -------- | ----------- |
 | userSteamId | String | No | 사용자 Steam 고유번호 |
-| amount | number | No | 입금 금액 |
+| amount | number | No | 입금 금액 (1 ~ 100M) |
 
 <br />
 
