@@ -1,4 +1,4 @@
-- **Overview** : 사용자에게 크레딧 입금
+- **Overview** : 사용자에게 크레딧 지급
 - **HTTP Method** : `POST`
 - **Endpoint** : `jbank.vactor0911.dev/api/bank/v1/transaction/deposit`
 
