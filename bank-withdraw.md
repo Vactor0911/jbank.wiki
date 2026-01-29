@@ -86,7 +86,7 @@ curl -X POST https://jbank.vactor0911.dev/api/bank/v1/transaction/withdraw \
 ```json
 {
     "success": false,
-    "message": "유효하지 않은 API 키입니다."
+    "error": "유효하지 않은 API 키입니다."
 }
 ```
 
@@ -94,4 +94,4 @@ curl -X POST https://jbank.vactor0911.dev/api/bank/v1/transaction/withdraw \
 | parameter | type | optional | description |
 | --------- | ------ | -------- | ----------- |
 | success | String | No | 처리 성공 여부 |
-| message | String | No | 처리 결과 메시지 |
+| error | String | No | 처리 결과 메시지 |
