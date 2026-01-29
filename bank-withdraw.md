@@ -37,7 +37,7 @@ curl -X POST https://jbank.vactor0911.dev/api/bank/v1/transaction/withdraw \
 ```json
 {
     "success": true,
-    "message": "성공적으로 입금되었습니다.",
+    "message": "성공적으로 출금되었습니다.",
     "data": {
         "transaction": {
             "uuid": "transaction-uuid",
