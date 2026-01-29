@@ -94,4 +94,4 @@ curl -X POST https://jbank.vactor0911.dev/api/bank/v1/transaction/deposit \
 | parameter | type | optional | description |
 | --------- | ------ | -------- | ----------- |
 | success | String | No | 처리 성공 여부 |
-| error | String | No | 처리 결과 메시지 |
+| error | String | No | 에러 메시지 |
